@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Portafolio</title>
+    <meta name="description" content="Portfolio for the Microsoft Full-Stack 3rd course's final project.">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body" class="container">
+
+    <header id="header" class="header">
+        <h1>My portfolio, bro</h1>
+        <button id="hamburger-menu" class="hamburger-menu" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+        <nav id="navbar" role="navigation" aria-label="Main navigation">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#about-me">About moi</a></li>
+                <li class="nav-item"><a href="#projects">Personal projects</a></li>
+                <li class="nav-item"><a href="#skills">My skills</a></li>
+                <li class="nav-item"><a href="#contact-me">Contact me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-area" class="main-container">
+        <section id="about-me" class="main-item">
+            <h2>About me</h2>
+            <p>I'm epic</p>
+        </section>
+
+        <section id="projects" class="main-item">
+            <h2 class="project-div">Projects</h2>
+            <section id="projects-section" class="project-div">
+                <article id="project-1" class="project-item">
+                    <h3>Project 1</h3>
+                    <p>Epic, ultra impressive project.</p>
+                </article>
+                <article id="project-2" class="project-item">
+                    <h3>Project 2</h3>
+                    <p>Even more impressive project.</p>
+                </article>
+                <article id="project-3" class="project-item">
+                    <h3>Project 3</h3>
+                    <p>Youl'll never believe it. An even cooler, more epic and much more impressive project.</p>
+                </article>
+            </section>
+        </section>
+
+        <section id="skills" class="main-item">
+            <h2>My skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>C#</li>
+                <li>PHP</li>
+                <li>JavaScript</li>
+            </ul>
+        </section>
+
+        <section id="contact-me" class="main-item">
+            <h2>Contact me</h2>
+            <form id="contact-form" aria-label="Contact Form" novalidate>
+                <div class="form-group">
+                    <label for="name">Enter your name:</label>
+                    <input type="text" name="name" id="name" required placeholder="Name" aria-describedby="name-error">
+                    <span class="error-message" id="name-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Enter your email:</label>
+                    <input type="email" name="email" id="email" required placeholder="example@email.com" aria-describedby="email-error">
+                    <span class="error-message" id="email-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Comment:</label>
+                    <textarea name="message" id="message" rows="5" required placeholder="Enter your message..." aria-describedby="message-error"></textarea>
+                    <span class="error-message" id="message-error" role="alert"></span>
+                </div>
+
+                <button type="submit">Send message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="copyright" class="footer">
+        <p>&copy; 2025 My Portfolio. All rights reveserved.</p>
+    </footer>
+
+    <!-- Lightbox for project details -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-labelledby="lightbox-title" aria-hidden="true">
+        <div class="lightbox-content">
+            <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+            <h3 id="lightbox-title" class="lightbox-title"></h3>
+            <p id="lightbox-description" class="lightbox-description"></p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
